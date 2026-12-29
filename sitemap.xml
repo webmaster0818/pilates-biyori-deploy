@@ -2,9 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://biyori-pilates.com/</loc><lastmod>2026-12-25</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://biyori-pilates.com/area/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://biyori-pilates.com/articles/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://biyori-pilates.com/articles/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/studios/</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://biyori-pilates.com/basics/</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://biyori-pilates.com/basics/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/benefits/</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/ai-soudan/</loc><lastmod>2026-04-12</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/widget/</loc><lastmod>2026-04-12</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
@@ -22,7 +22,7 @@
   <url><loc>https://biyori-pilates.com/area/akasaka/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/area/akashi/</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/akihabara/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://biyori-pilates.com/area/akita/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://biyori-pilates.com/area/akita/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/amagasaki/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/anjo/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/aobadai/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -72,7 +72,7 @@
   <url><loc>https://biyori-pilates.com/area/futakotamagawa/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/futamatagawa/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/gakugei-daigaku/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://biyori-pilates.com/area/gamo/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://biyori-pilates.com/area/gamo/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/gamoyonchome/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/gifu/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/ginza/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -121,7 +121,7 @@
   <url><loc>https://biyori-pilates.com/area/iidabashi/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/ikebukuro/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/area/ikejiri-ohashi/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://biyori-pilates.com/area/ikoma/</loc><lastmod>2026-11-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://biyori-pilates.com/area/ikoma/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/isehara/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/itami/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/izumi/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -217,7 +217,7 @@
   <url><loc>https://biyori-pilates.com/area/motomachi/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/area/motoyawata/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/musashi-urawa/</loc><lastmod>2026-10-16</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://biyori-pilates.com/area/musashikoganei/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://biyori-pilates.com/area/musashikoganei/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/musashikosugi/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/area/musashikoyama/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/musashisakai/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -233,7 +233,7 @@
   <url><loc>https://biyori-pilates.com/area/nakano-sakaue/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/nakayama/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/namba/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://biyori-pilates.com/area/nara/</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://biyori-pilates.com/area/nara/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/narimasu/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/nerima/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/neyagawa/</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -357,7 +357,7 @@
   <url><loc>https://biyori-pilates.com/area/tsudanuma/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/tsukaguchi/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/tsukamoto/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://biyori-pilates.com/area/tsukiji/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://biyori-pilates.com/area/tsukiji/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/tsukuba/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/tsunashima/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://biyori-pilates.com/area/tsurumi/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -401,7 +401,7 @@
   <url><loc>https://biyori-pilates.com/articles/pilates-8-principles/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/articles/pilates-asa-yoru/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/articles/pilates-back-pain/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://biyori-pilates.com/articles/pilates-beginner-home/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://biyori-pilates.com/articles/pilates-beginner-home/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/articles/pilates-beginner-studio/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/articles/pilates-bicycle-method/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/articles/pilates-biyou/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -409,7 +409,7 @@
   <url><loc>https://biyori-pilates.com/articles/pilates-breathing/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/articles/pilates-cadillac/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/articles/pilates-cat-cow-method/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://biyori-pilates.com/articles/pilates-chugakusei/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://biyori-pilates.com/articles/pilates-chugakusei/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/articles/pilates-classical-vs-contemporary/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/articles/pilates-clothing-guide/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/articles/pilates-control-balance-method/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -470,7 +470,7 @@
   <url><loc>https://biyori-pilates.com/articles/pilates-reformer-short-box/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/articles/pilates-reformer-towa/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/articles/pilates-rehabilitation/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://biyori-pilates.com/articles/pilates-rigaku-ryouhoushi/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://biyori-pilates.com/articles/pilates-rigaku-ryouhoushi/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/articles/pilates-rocking-method/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/articles/pilates-roll-over-method/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/articles/pilates-roll-up-method/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -510,7 +510,7 @@
   <url><loc>https://biyori-pilates.com/brands/pilates-k/</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/brands/rintosull/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/brands/the-silk/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://biyori-pilates.com/brands/club-pilates/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://biyori-pilates.com/brands/club-pilates/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/brands/pilates-mee/</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/brands/24-7pilates/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://biyori-pilates.com/brands/days-pilates/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
